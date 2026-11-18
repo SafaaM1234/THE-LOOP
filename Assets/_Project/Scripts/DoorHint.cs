@@ -3,23 +3,24 @@ using UnityEngine;
 
 public class DoorHint : MonoBehaviour
 {
-    public Transform player;
     public GameObject interactionText;
 
-    public float detectionDistance = 3f;
-
-    void Update()
+    private void Start()
     {
-        float distance = Vector3.Distance(
-            player.position,
-            transform.position
-        );
+        interactionText.SetActive(false);
+    }
 
-        if (distance <= detectionDistance)
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player"))
         {
             interactionText.SetActive(true);
         }
-        else
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Player"))
         {
             interactionText.SetActive(false);
         }

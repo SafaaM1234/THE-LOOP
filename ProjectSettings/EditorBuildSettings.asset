@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_Project/Scenes/MainScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/_Project/Scenes/WhiteRoom.unity
+    guid: f11008c3e0d95c643917292e5605a828
+  - enabled: 1
+    path: Assets/_Project/Scenes/Shadow.unity
+    guid: 89bf73d945d204b4db66ac79fc7a1434
+  - enabled: 1
+    path: Assets/_Project/Scenes/Watcher.unity
+    guid: 58b42976e0d6c5f4da78216e7e9ce1ae
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
