@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -23,7 +22,6 @@ public class DogFollower : MonoBehaviour
     {
         agent = GetComponent<NavMeshAgent>();
 
-        // البحث عن AudioSource حتى داخل Child Objects
         if (dogAudio == null)
         {
             dogAudio = GetComponent<AudioSource>();
@@ -31,10 +29,8 @@ public class DogFollower : MonoBehaviour
             if (dogAudio == null)
                 dogAudio = GetComponentInChildren<AudioSource>(true);
         }
-    }
 
-    void Start()
-    {
+        // Setup moved here from Start() so it can't override playback
         if (dogAudio != null)
         {
             dogAudio.playOnAwake = false;
@@ -84,6 +80,12 @@ public class DogFollower : MonoBehaviour
         {
             Debug.LogError("PLAYER IS NOT ASSIGNED!");
             return;
+        }
+
+        
+        if (dogAudio != null && !dogAudio.gameObject.activeInHierarchy)
+        {
+            dogAudio.gameObject.SetActive(true);
         }
 
         isFollowing = true;
