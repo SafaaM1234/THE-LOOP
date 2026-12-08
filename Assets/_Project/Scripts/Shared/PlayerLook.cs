@@ -25,7 +25,7 @@ public class PlayerLook : MonoBehaviour
         xRotation = Mathf.Clamp(xRotation, -85f, 85f);
 
         transform.localRotation =
-            Quaternion.Euler(xRotation, xRotation, 0f);
+            Quaternion.Euler(xRotation, 0f, 0f);
 
         playerBody.Rotate(Vector3.up * mouseX);
     }
