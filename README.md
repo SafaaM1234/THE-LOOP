@@ -70,7 +70,10 @@ The repository contains the Unity project files, including:
 
 ## 7. Team
 
-Developed as an academic project using Unity.
+This project is developed by:
+
+- 🔷 [Safaa MOUNKID](https://github.com/SafaaM1234)
+- 🔷 [Imane ZAZA](https://github.com/zazaimane2005-jpg)
 
 ---
 
