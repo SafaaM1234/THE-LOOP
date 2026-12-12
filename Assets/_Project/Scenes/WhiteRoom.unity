@@ -986,7 +986,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &300022765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4225,8 +4225,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a81cb3f2aca1dd440a279c81c7ae1adc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
-  playerCamera: {fileID: 1046390804}
-  interactionDistance: 3
+  viewCamera: {fileID: 0}
+  promptText: {fileID: 0}
+  reach: 2.5
 --- !u!114 &1244629126
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6540,6 +6541,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomTransition
   nextRoomName: Shadow
+  requiredExitDoor: {fileID: 0}
 --- !u!65 &1832854722
 BoxCollider:
   m_ObjectHideFlags: 0

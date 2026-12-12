@@ -4396,6 +4396,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomTransition
   nextRoomName: Shadow
+  requiredExitDoor: {fileID: 0}
 --- !u!65 &1724080357
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4856,7 +4857,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec195ea77651e29439e7659aa1153cc2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoomTransition1
-  nextRoomName: Forest
+  nextRoomName: Ending
 --- !u!1 &1868882836
 GameObject:
   m_ObjectHideFlags: 0
@@ -5256,8 +5257,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a81cb3f2aca1dd440a279c81c7ae1adc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
-  playerCamera: {fileID: 961739752}
-  interactionDistance: 2.5
+  viewCamera: {fileID: 0}
+  promptText: {fileID: 0}
+  reach: 2.5
 --- !u!114 &2068793251
 MonoBehaviour:
   m_ObjectHideFlags: 0

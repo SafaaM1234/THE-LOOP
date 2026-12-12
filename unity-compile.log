@@ -1,0 +1,28 @@
+[CoreBusinessMetrics] System persistent data directory not found: 
+[CoreBusinessMetrics] Unable to configure cache. Connection string was invalid or not specified.
+VBCSCompilerServerWatchdog: watching VBCSCompiler (PID 43848)
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.26f1 (de8167e7440c) revision 14582119'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Connection to channel LicenseClient-pc refused
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'fr' Physical Memory: 16227 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-11T16:14:34Z
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'ERROR_SUCCESS == status'
+[Licensing::Module] Successfully launched the LicensingClient (PId: 40600)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.26f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+C:\Users\pc\Desktop\THE-LOOP
+-logFile
+C:\Users\pc\Desktop\THE-LOOP\unity-compile.log
+Successfully changed project path to: C:\Users\pc\Desktop\THE-LOOP
+C:/Users/pc/Desktop/THE-LOOP
+Exiting without the bug reporter. Application will terminate with return code 1

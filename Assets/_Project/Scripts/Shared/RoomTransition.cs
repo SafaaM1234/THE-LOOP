@@ -26,7 +26,7 @@ public class RoomTransition : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player") && !hasTransitioned)
+        if ((other.CompareTag("Player") || other.GetComponentInParent<Interactor>()) && !hasTransitioned)
         {
             if (requiredExitDoor && !requiredExitDoor.IsOpen) return;
             LoadNextRoom();

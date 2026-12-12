@@ -1,1 +1,1 @@
-public enum InteractionState { Locked, Closed, Opening, Open }
+public enum InteractionState { Locked, Closed, Opening, Open, Closing }

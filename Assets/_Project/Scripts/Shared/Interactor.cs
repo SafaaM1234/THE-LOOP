@@ -10,6 +10,9 @@ public class Interactor : MonoBehaviour
     public bool ControlsEnabled { get; private set; } = true;
     string announcement;
     float announcementUntil;
+    Collider lastLoggedCollider;
+    IInteractable lastLoggedTarget;
+    bool hasLoggedRaycastState;
 
     protected virtual void Awake()
     {
@@ -21,16 +24,60 @@ public class Interactor : MonoBehaviour
 
     protected virtual void Update()
     {
-        if (!ControlsEnabled || !viewCamera) return;
+        if (!ControlsEnabled || !viewCamera)
+        {
+            if (Input.GetKeyDown(KeyCode.E))
+                Debug.Log($"[Interactor] E pressed but interaction is unavailable. ControlsEnabled={ControlsEnabled}, hasViewCamera={(bool)viewCamera}.", this);
+            return;
+        }
         IInteractable target = null;
-        if (Physics.Raycast(viewCamera.transform.position, viewCamera.transform.forward, out RaycastHit hit, reach))
+        if (Physics.Raycast(viewCamera.transform.position, viewCamera.transform.forward, out RaycastHit hit,
+                            reach, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
         {
             MonoBehaviour[] behaviours = hit.collider.GetComponentsInParent<MonoBehaviour>();
             foreach (MonoBehaviour behaviour in behaviours)
-                if (behaviour is IInteractable interactable) { target = interactable; break; }
+                if (behaviour && behaviour.isActiveAndEnabled && behaviour is IInteractable interactable)
+                { target = interactable; break; }
         }
-        if (promptText) promptText.text = Time.time < announcementUntil ? announcement : target == null ? "" : target.Prompt + " [E]";
-        if (target != null && Input.GetKeyDown(KeyCode.E)) target.Interact(this);
+
+        if (!hasLoggedRaycastState || hit.collider != lastLoggedCollider || target != lastLoggedTarget)
+        {
+            string hitName = hit.collider ? hit.collider.name : "<nothing>";
+            string layerName = hit.collider ? LayerMask.LayerToName(hit.collider.gameObject.layer) : "n/a";
+            bool layerInRaycastMask = hit.collider &&
+                (Physics.DefaultRaycastLayers & (1 << hit.collider.gameObject.layer)) != 0;
+            string targetName = target is MonoBehaviour targetBehaviour
+                ? $"{targetBehaviour.GetType().Name} on '{targetBehaviour.gameObject.name}'"
+                : "<no IInteractable on the hit object or its parents>";
+            string promptState = promptText
+                ? $"Prompt='{target?.Prompt ?? ""}', textObjectActive={promptText.gameObject.activeInHierarchy}, textEnabled={promptText.enabled}"
+                : "PromptText=<unassigned>";
+
+            Debug.Log($"[Interactor] Ray hit '{hitName}' (layer='{layerName}', inMask={layerInRaycastMask}, " +
+                      $"trigger={(hit.collider && hit.collider.isTrigger)}, " +
+                      $"colliderEnabled={(!hit.collider || hit.collider.enabled)}); detected {targetName}. {promptState}", this);
+
+            lastLoggedCollider = hit.collider;
+            lastLoggedTarget = target;
+            hasLoggedRaycastState = true;
+        }
+
+        if (promptText)
+        {
+            string targetPrompt = target == null ? "" : target.Prompt;
+            if (!string.IsNullOrEmpty(targetPrompt) && !targetPrompt.StartsWith("Press E", System.StringComparison.OrdinalIgnoreCase))
+                targetPrompt += " [E]";
+            promptText.text = Time.time < announcementUntil ? announcement : targetPrompt;
+        }
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            string targetName = target is MonoBehaviour targetBehaviour
+                ? $"{targetBehaviour.GetType().Name} on '{targetBehaviour.gameObject.name}'"
+                : "<no interactable target>";
+            Debug.Log($"[Interactor] E pressed; ControlsEnabled={ControlsEnabled}; target={targetName}.", this);
+            if (target != null)
+                target.Interact(this);
+        }
     }
 
     void OnItemAdded(string itemId, int amount)

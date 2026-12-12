@@ -2,30 +2,33 @@ using UnityEngine;
 
 public sealed class NoteReader : MonoBehaviour, IInteractable
 {
-    [SerializeField] NotePanel panel;
     [SerializeField] ClosetInteractable closet;
-    bool referencesValid = true;
-
-    public string Prompt => "Read Note";
 
     void Awake()
     {
-        if (!panel)
+        if (!closet) closet = GetComponentInParent<ClosetInteractable>();
+        if (!GetComponentInChildren<Collider>(true))
         {
-            Debug.LogError("NoteReader requires a NotePanel reference.", this);
-            referencesValid = false;
-        }
-        if (!closet)
-        {
-            Debug.LogError("NoteReader requires a ClosetInteractable reference so the clue stays locked until the closet is opened.", this);
-            referencesValid = false;
+            var box = gameObject.AddComponent<BoxCollider>();
+            Renderer visual = GetComponent<Renderer>();
+            if (visual)
+            {
+                Vector3 scale = transform.lossyScale;
+                Bounds bounds = visual.bounds;
+                box.center = transform.InverseTransformPoint(bounds.center);
+                box.size = new Vector3(
+                    scale.x == 0f ? 0.1f : Mathf.Max(0.1f, bounds.size.x / Mathf.Abs(scale.x)),
+                    scale.y == 0f ? 0.1f : Mathf.Max(0.1f, bounds.size.y / Mathf.Abs(scale.y)),
+                    scale.z == 0f ? 0.1f : Mathf.Max(0.1f, bounds.size.z / Mathf.Abs(scale.z)));
+            }
         }
     }
 
+    public string Prompt => closet && closet.IsOpen ? "Press E to read the note" : "";
+
     public void Interact(Interactor interactor)
     {
-        if (!referencesValid || !interactor) return;
-        if (!closet.IsOpen) return;
-        panel.Show(interactor);
+        if (interactor && closet && closet.IsOpen)
+            NotificationUI.Show("CODE FOUND", "The code is 4271.", label: "PUZZLE CLUE");
     }
 }
