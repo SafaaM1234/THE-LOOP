@@ -413,9 +413,9 @@ We tested all the features and constraints of each room.
 
 This project is developed by:
 
-- 🔷 [**Safaa MOUNKID**](https://github.com/SafaaM1234) — main room **Shadow**, WhiteRoom
-- 🔷 [**Imane ZAZA**](https://github.com/zazaimane2005-jpg) — **Watcher** room, WhiteRoom
-
+- 🔷 [**Safaa MOUNKID**](https://github.com/SafaaM1234) 
+- 🔷 [**Imane ZAZA**](https://github.com/zazaimane2005-jpg)
+  
 <br>
 
 <div align="center">
