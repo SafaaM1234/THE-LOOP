@@ -204,7 +204,7 @@ Le joueur se réveille dans une **grande salle blanche**, sans savoir comment il
 
 1. **L'exploration** : la salle contient **12 horloges** qui tournent. Le joueur les examine pour retrouver celle qui cache la clé. Le **clic gauche** récupère une horloge, et la touche **F** arrête leur rotation pour les inspecter plus facilement.
 2. **Le danger** : récupérer la **cinquième horloge** déclenche un **tremblement de terre**.
-3. **La poursuite** : quand le joueur a collecté **les 12 horloges**, un **chien zombie** apparaît et le poursuit à travers la salle. La clé est collecté et le joueur doit rejoindre rapidement la porte de sortie pour s'échapper.
+3. **La poursuite** : quand le joueur a collecté **la cinquième horloge**, un **chien zombie** apparaît et le poursuit à travers la salle. La clé est collecté automatiquement et le joueur doit rejoindre rapidement la porte de sortie pour s'échapper.
 
 **Objectif :** collecter les horloges, récupérer la clé et atteindre la porte avant que le chien zombie ne l'attrape.
 
@@ -221,7 +221,6 @@ Le joueur se réveille dans une **grande salle blanche**, sans savoir comment il
 
 | Script | Description |
 |---|---|
-| `RoomIntroManager` | Écran d'introduction avec l'image-titre et le bouton START GAME |
 | `PlayerClockInteraction` | Raycast depuis la caméra et collecte au clic gauche (portée de 2,5 m) |
 | `ClockCollectible` | Horloge collectable, détruite après collecte, avec option de clé |
 | `ClockCollectionManager` | Compte les horloges, met à jour l'interface, déclenche le séisme et le chien |
@@ -276,7 +275,6 @@ Ces scripts sont partagés par plusieurs salles (dossier `Scripts/Shared`).
 | 🎯 Détection | `Interactor` / `PlayerInteraction` | Raycast de 2,5 m depuis la caméra, message TextMeshPro, touche **E** |
 | 🎒 Inventaire | `Inventory` | `Dictionary<string,int>` avec événements d'ajout et de retrait |
 | 🚪 Transition | `RoomTransition` | Passage d'une scène à l'autre, avec porte requise le cas échéant |
-| ⏲️ Chrono global | `GameSessionTimer` | Temps de partie conservé entre les scènes |
 
 ### 🏗️ Principes de conception
 
@@ -300,7 +298,6 @@ Ces scripts sont partagés par plusieurs salles (dossier `Scripts/Shared`).
 | 🧭 Navigation | **AI Navigation** (NavMesh) pour le chien zombie |
 | 🎞️ Animation | **Animator** (contrôleur du chien) |
 | 🔊 Audio | `find_treasure`, `gotU`, `introwatcher`, `dog`, `ending` |
-| 📦 Modèles 3D | Mobilier de la chambre, coffre, keypad, miroir, kit *Barking Dog*, horloges |
 
 ---
 
@@ -376,12 +373,13 @@ Nous avons testé l'ensemble des fonctionnalités et des contraintes de chaque s
 
 | Test | Résultat |
 |---|:---:|
-| L'écran d'introduction et le bouton START GAME lancent la salle | ✔ |
 | Les 12 horloges se collectent au clic gauche et le compteur est juste | ✔ |
 | La touche F fige la rotation des horloges | ✔ |
 | Le séisme démarre à la 5ᵉ horloge | ✔ |
-| Après la 12ᵉ horloge, le chien zombie apparaît et poursuit le joueur sur le NavMesh | ✔ |
-| La clé tombée se ramasse et la porte de sortie fonctionne | ✔ |
+| Après la recuperation du 5ᵉ horloge, le chien zombie apparaît et poursuit le joueur sur le NavMesh | ✔ |
+| La clé est automatiquement récupérée et la porte de sortie fonctionne | ✔ |
+| La collecte de la cinquième horloge déclenche le séisme et l'apparition du chien zombie | ✔ |
+| Le chien zombie poursuit le joueur à l'aide du NavMesh| ✔ |
 | La transition vers la scène finale fonctionne | ✔ |
 
 ### 🌌 Ending
