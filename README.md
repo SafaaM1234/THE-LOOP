@@ -298,7 +298,7 @@ These scripts are shared by several rooms (`Scripts/Shared` folder).
 | 🔤 Interface | **TextMeshPro** and **UGUI** |
 | 🧭 Navigation | **AI Navigation** (NavMesh) for the zombie dog |
 | 🎞️ Animation | **Animator** (dog controller) |
-| 🔊 Audio | `find_treasure`, `gotU`, `introwatcher`, `dog`, `ending` |
+| 🔊 Audio | Sound effects and ambient audio have been added to the different scenes to enhance the atmosphere and improve player immersion. |
 
 ---
 
