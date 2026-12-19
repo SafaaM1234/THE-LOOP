@@ -165,8 +165,7 @@ flowchart LR
 
 ### 📖 Scénario
 
-Le joueur se réveille dans une **grande salle blanche**, sans savoir comment il y est arrivé. Il doit trouver la **porte de sortie**. Une chute dans le vide signifie la défaite. La porte mène à la salle Shadow. C'est ici que démarre le **chronomètre global** de la partie.
-
+Le joueur se réveille dans une **grande salle blanche**, sans savoir comment il y est arrivé. Il doit trouver la **porte de sortie**. Une chute dans le vide signifie la défaite. La porte mène à la salle Shadow.
 ### ✨ Fonctionnalités
 
 - 🚪 **Porte interactive** : le joueur s'en approche, un message d'aide apparaît, et **E** l'ouvre avec une animation.
