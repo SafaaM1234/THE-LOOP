@@ -318,7 +318,7 @@ THE LOOP/
 │   │   └── textures/         → Textures utilisées dans le projet
 │   ├── Settings/             → Ressources de configuration Unity
 │   ├── TextMesh Pro/         → Ressources TextMesh Pro
-│   ├── TutorialInfo/         → Informations du tutoriel Unity
+│   ├── TutorialInfo/         
 │   ├── InputSystem_Actions.inputactions
 │   └── Readme.asset
 │

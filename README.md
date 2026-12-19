@@ -318,8 +318,7 @@ THE LOOP/
 │   │   └── textures/         → Textures used in the project
 │   ├── Settings/             → Unity project settings assets
 │   ├── TextMesh Pro/         → TextMesh Pro resources
-│   ├── TutorialInfo/         → Unity tutorial information
-│   ├── InputSystem_Actions.inputactions
+│   ├── TutorialInfo/         
 │   └── Readme.asset
 │
 ├── Images/                   → Screenshots of the game
