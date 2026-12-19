@@ -305,24 +305,36 @@ These scripts are shared by several rooms (`Scripts/Shared` folder).
 ## 📁 Project Structure
 
 ```text
+
 THE LOOP/
 ├── Assets/
-│   └── _Project/
-│       ├── Animations/        → dog animation controller
-│       ├── Audio/             → ambience, sound effects and music
-│       ├── Materials/         → materials
-│       ├── Models 3D/         → furniture, chest, keypad, mirror, dog, clocks
-│       ├── Scenes/            → WhiteRoom, Shadow, Watcher, Ending
-│       ├── Scripts/
-│       │   ├── Shared/        → movement, camera, interaction, inventory, transitions
-│       │   ├── WhiteRoom/     → door, fall, Game Over
-│       │   ├── Shadow/        → puzzle, keypad, chest, countdown
-│       │   ├── watcher_script/→ clocks, dog, earthquake
-│       │   └── ending/        → final sequence
-│       └── textures/          → textures
-├── Images/                    → room screenshots
-├── Packages/
-└── ProjectSettings/
+│   ├── _Project/
+│   │   ├── Animations/       → Animation controllers and animations
+│   │   ├── Audio/            → Sound effects and ambient audio
+│   │   ├── Materials/        → Materials used in the scenes
+│   │   ├── Models 3D/        → 3D models and game objects
+│   │   ├── Scenes/           → WhiteRoom, Shadow, Watcher, Ending
+│   │   ├── Scripts/          → C# game scripts
+│   │   └── textures/         → Textures used in the project
+│   ├── Settings/             → Unity project settings assets
+│   ├── TextMesh Pro/         → TextMesh Pro resources
+│   ├── TutorialInfo/         → Unity tutorial information
+│   ├── InputSystem_Actions.inputactions
+│   └── Readme.asset
+│
+├── Images/                   → Screenshots of the game
+├── Packages/                 → Unity package dependencies
+├── ProjectSettings/          → Unity project configuration
+├── Video/
+│   ├── CSharp.mp4            → Complete gameplay demonstration
+│   ├── room1.mp4             → WhiteRoom Game Over test
+│   └── room2.mp4             → Shadow Game Over test
+│
+├── README.md
+├── README.fr.md
+├── .gitattributes
+└── .gitignore
+
 ```
 
 ---
@@ -402,7 +414,16 @@ This limitation mainly concerns the transitions between scenes rather than the i
 
 ## 🎬 Demo Video
 
-▶️ **[Watch the demo video](Video/THE_LOOP_demo.mp4)**
+The `Video/` folder contains three videos demonstrating the project:
+
+- **CSharp.mp4**: Complete gameplay demonstration of THE LOOP, showing the overall game experience.
+- **room1.mp4**: Gameplay test showing the Game Over sequence in the WhiteRoom.
+- **room2.mp4**: Gameplay test showing the Game Over sequence in the Shadow room.
+
+To watch the complete gameplay demonstration, click the link below:
+
+▶️[**Watch the full demo**](https://drive.google.com/file/d/1mYfOu_LliDZY25xCiZdptR68Lt3E_DYM/view?usp=sharing)
+
 
 > 📝 *Note: slight desynchronization is visible in the video. It comes from starting the game and the screen recording at the same time, which is heavy for the computer used. It does not appear during normal gameplay.*
 

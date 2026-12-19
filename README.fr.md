@@ -305,24 +305,36 @@ Ces scripts sont partagés par plusieurs salles (dossier `Scripts/Shared`).
 ## 📁 Structure du projet
 
 ```text
+
 THE LOOP/
 ├── Assets/
-│   └── _Project/
-│       ├── Animations/        → contrôleur d'animation du chien
-│       ├── Audio/             → ambiances, effets sonores et musiques
-│       ├── Materials/         → matériaux
-│       ├── Models 3D/         → mobilier, coffre, keypad, miroir, chien, horloges
-│       ├── Scenes/            → WhiteRoom, Shadow, Watcher, Ending
-│       ├── Scripts/
-│       │   ├── Shared/        → déplacement, caméra, interaction, inventaire, transitions
-│       │   ├── WhiteRoom/     → porte, chute, Game Over
-│       │   ├── Shadow/        → énigme, keypad, coffre, compte à rebours
-│       │   ├── watcher_script/→ horloges, chien, séisme
-│       │   └── ending/        → séquence finale
-│       └── textures/          → textures
-├── Images/                    → captures des salles
-├── Packages/
-└── ProjectSettings/
+│   ├── _Project/
+│   │   ├── Animations/       → Contrôleurs et animations
+│   │   ├── Audio/            → Effets sonores et sons d'ambiance
+│   │   ├── Materials/        → Matériaux utilisés dans les scènes
+│   │   ├── Models 3D/        → Modèles 3D et objets du jeu
+│   │   ├── Scenes/           → WhiteRoom, Shadow, Watcher, Ending
+│   │   ├── Scripts/          → Scripts C# du jeu
+│   │   └── textures/         → Textures utilisées dans le projet
+│   ├── Settings/             → Ressources de configuration Unity
+│   ├── TextMesh Pro/         → Ressources TextMesh Pro
+│   ├── TutorialInfo/         → Informations du tutoriel Unity
+│   ├── InputSystem_Actions.inputactions
+│   └── Readme.asset
+│
+├── Images/                   → Captures d'écran du jeu
+├── Packages/                 → Dépendances et packages Unity
+├── ProjectSettings/          → Configuration du projet Unity
+├── Video/
+│   ├── CSharp.mp4            → Démonstration complète du gameplay
+│   ├── room1.mp4             → Test du Game Over dans WhiteRoom
+│   └── room2.mp4             → Test du Game Over dans Shadow
+│
+├── README.md
+├── README.fr.md
+├── .gitattributes
+└── .gitignore
+
 ```
 
 ---
@@ -401,7 +413,16 @@ Cette limitation concerne principalement l'enchaînement des scènes et non le f
 ---
 ## 🎬 Vidéo de démonstration
 
-▶️ **[Voir la vidéo de démonstration](Video/THE_LOOP_demo.mp4)**
+Le dossier `Video/` contient trois vidéos présentant le projet :
+
+- **CSharp.mp4** : Démonstration complète du gameplay de THE LOOP, présentant l'expérience globale du jeu.
+- **room1.mp4** : Test du gameplay montrant la séquence Game Over dans la WhiteRoom.
+- **room2.mp4** : Test du gameplay montrant la séquence Game Over dans la salle Shadow.
+
+Pour regarder la démonstration complète du jeu, cliquez sur le lien ci-dessous :
+
+▶️ [**Regarder la démonstration **](https://drive.google.com/file/d/1mYfOu_LliDZY25xCiZdptR68Lt3E_DYM/view?usp=sharing)
+
 
 > 📝 *Remarque : de légers décalages sont visibles dans la vidéo. Ils proviennent du lancement simultané du jeu et de l'enregistrement d'écran, qui est lourd pour l'ordinateur utilisé. Ils n'apparaissent pas pendant le jeu normal.*
 
