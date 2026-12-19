@@ -44,8 +44,9 @@
 10. [📁 Project Structure](#-project-structure)
 11. [🚀 Installation and Launch](#-installation-and-launch)
 12. [✅ Tests Performed](#-tests-performed)
-13. [🎬 Demo Video](#-demo-video)
-14. [👥 Team](#-team)
+13. [⚠️ Known Bugs and Limitations](#-known-bugs-and-imitations)
+14. [🎬 Demo Video](#-demo-video)
+15. [👥 Team](#-team)
 
 ---
 
@@ -388,6 +389,14 @@ We tested all the features and constraints of each room.
 |---|:---:|
 | The text sequence and the music play correctly | ✔ |
 | The Restart button brings the player back to the start of the game | ✔ |
+
+---
+## ⚠️ Known Bugs and Limitations
+
+- **Room transitions:** when moving from one scene to another, some features may occasionally interfere with each other. This behavior can affect certain interactions or systems during scene transitions.
+- **Individual scene testing:** when each room is launched and tested independently, its features work correctly.
+
+This limitation mainly concerns the transitions between scenes rather than the individual functionality of each room.
 
 ---
 
