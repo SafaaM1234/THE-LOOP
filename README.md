@@ -165,8 +165,7 @@ flowchart LR
 
 ### 📖 Scenario
 
-The player wakes up in a **large white room** with no memory of how they got there. They must find the **exit door**. A fall off the edge means defeat. Going through the door leads to the Shadow room. This is where the game's **global timer** starts.
-
+The player wakes up in a **large white room** with no memory of how they got there. They must find the **exit door**. A fall off the edge means defeat. Going through the door leads to the Shadow room.
 ### ✨ Features
 
 - 🚪 **Interactive door**: the player approaches it, a help message appears, and **E** opens it with an animation.
