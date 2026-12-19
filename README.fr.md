@@ -44,8 +44,9 @@
 10. [📁 Structure du projet](#-structure-du-projet)
 11. [🚀 Installation et lancement](#-installation-et-lancement)
 12. [✅ Tests effectués](#-tests-effectués)
-13. [🎬 Vidéo de démonstration](#-vidéo-de-démonstration)
-14. [👥 Équipe](#-équipe)
+13. [⚠️ Problèmes connus et limitations](#-problèmes-connus-et-limitations)
+14. [🎬 Vidéo de démonstration](#-vidéo-de-démonstration)
+15. [👥 Équipe](#-équipe)
 
 ---
 
@@ -390,7 +391,14 @@ Nous avons testé l'ensemble des fonctionnalités et des contraintes de chaque s
 | Le bouton Restart ramène au début du jeu | ✔ |
 
 ---
+## ⚠️ Problèmes connus et limitations
 
+- **Transitions entre les salles :** lors du passage d'une scène à une autre, certaines fonctionnalités peuvent occasionnellement interférer entre elles. Ce comportement peut affecter certaines interactions ou certains systèmes pendant l'enchaînement des scènes.
+- **Lancement individuel des scènes :** lorsque chaque salle est lancée directement et testée indépendamment, ses fonctionnalités fonctionnent correctement.
+
+Cette limitation concerne principalement l'enchaînement des scènes et non le fonctionnement individuel des salles.
+
+---
 ## 🎬 Vidéo de démonstration
 
 ▶️ **[Voir la vidéo de démonstration](Video/THE_LOOP_demo.mp4)**
