@@ -202,21 +202,14 @@ The player wakes up in a **large white room** with no memory of how they got the
 
 *The Watcher.* A mysterious room full of clocks. The player must find a key hidden in one of them, but they are not alone: something is watching them, and sooner or later it will chase them.
 
-1. **Introduction**: before entering the room, the player sees an image titled **"THE WATCHER"** and a **START GAME** button. A mysterious voice presents the mission.
-2. **Instructions**: the player receives the following rules:
-   - *Collect all the clocks.*
-   - *Find the special clock that holds the key.*
-   - *Find the key before collecting the fifth clock.*
-   - *Something is watching you. Don't waste time.*
-3. **Exploration**: the room contains **12 spinning clocks**. The player examines them to find the one hiding the key. A **left click** collects a clock, and the **F** key stops the clocks' rotation to make them easier to inspect.
-4. **Danger**: collecting the **fifth clock** triggers an **earthquake**.
-5. **The chase**: once the player has collected **all 12 clocks**, a **zombie dog** appears and chases them across the room. The key has fallen to the ground: the player must grab it and quickly reach the exit door to escape.
+1. **Exploration**: the room contains **12 spinning clocks**. The player examines them to find the one hiding the key. A **left click** collects a clock, and the **F** key stops the clocks' rotation to make them easier to inspect.
+2. **Danger**: collecting the **fifth clock** triggers an **earthquake**.
+3. **The chase**: once the player has collected **fifth clock**, a **zombie dog** appears and chases them across the room. The key is automatically collected and the player must quickly reach the exit door to escape.
 
 **Goal:** collect the clocks, get the key and reach the door before the zombie dog catches you.
 
 ### ✨ Features
 
-- 🎬 **Intro screen** with title image, START GAME button and a mysterious voice.
 - 🕰️ **Clock collection**: a raycast from the camera detects the targeted clock, and a left click collects it. An on-screen counter shows progress (**x / 12**).
 - 🗝️ **Special clock**: one of the clocks hides the key.
 - 🌍 **Earthquake**: the camera and the room shake.
@@ -228,7 +221,6 @@ The player wakes up in a **large white room** with no memory of how they got the
 
 | Script | Description |
 |---|---|
-| `RoomIntroManager` | Intro screen with the title image and the START GAME button |
 | `PlayerClockInteraction` | Raycast from the camera and collection on left click (2.5 m range) |
 | `ClockCollectible` | Collectable clock, destroyed after collection, with an optional key |
 | `ClockCollectionManager` | Counts the clocks, updates the UI, triggers the earthquake and the dog |
@@ -283,7 +275,6 @@ These scripts are shared by several rooms (`Scripts/Shared` folder).
 | 🎯 Detection | `Interactor` / `PlayerInteraction` | 2.5 m raycast from the camera, TextMeshPro message, **E** key |
 | 🎒 Inventory | `Inventory` | `Dictionary<string,int>` with add and remove events |
 | 🚪 Transition | `RoomTransition` | Moves from one scene to the next, with a required door when needed |
-| ⏲️ Global timer | `GameSessionTimer` | Game time kept across scenes |
 
 ### 🏗️ Design principles
 
@@ -307,7 +298,6 @@ These scripts are shared by several rooms (`Scripts/Shared` folder).
 | 🧭 Navigation | **AI Navigation** (NavMesh) for the zombie dog |
 | 🎞️ Animation | **Animator** (dog controller) |
 | 🔊 Audio | `find_treasure`, `gotU`, `introwatcher`, `dog`, `ending` |
-| 📦 3D models | Bedroom furniture, chest, keypad, mirror, *Barking Dog* kit, clocks |
 
 ---
 
@@ -383,12 +373,13 @@ We tested all the features and constraints of each room.
 
 | Test | Result |
 |---|:---:|
-| The intro screen and the START GAME button start the room | ✔ |
 | The 12 clocks are collected with a left click and the counter is correct | ✔ |
 | The F key freezes the clocks' rotation | ✔ |
 | The earthquake starts at the 5th clock | ✔ |
-| After the 12th clock, the zombie dog appears and chases the player on the NavMesh | ✔ |
-| The fallen key can be picked up and the exit door works | ✔ |
+| After the collect of the 5th clock, the zombie dog appears and chases the player on the NavMesh | ✔ |
+| The key is automatically collected and the exit door works | ✔ |
+| Collecting the fifth clock triggers the earthquake and the zombie dog's appearance | ✔ |
+| The zombie dog chases the player using the NavMesh | ✔ |
 | The transition to the final scene works | ✔ |
 
 ### 🌌 Ending
