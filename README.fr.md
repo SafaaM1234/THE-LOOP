@@ -202,21 +202,14 @@ Le joueur se réveille dans une **grande salle blanche**, sans savoir comment il
 
 *The Watcher.* Une chambre mystérieuse remplie d'horloges. Le joueur doit trouver une clé cachée dans l'une d'elles, mais il n'est pas seul : quelque chose l'observe, et finira par le poursuivre.
 
-1. **L'introduction** : avant d'entrer dans la salle, le joueur découvre une image intitulée **« THE WATCHER »** et un bouton **START GAME**. Une voix mystérieuse présente la mission.
-2. **Les instructions** : le joueur reçoit les consignes suivantes :
-   - *Collect all the clocks.*
-   - *Find the special clock that holds the key.*
-   - *Find the key before collecting the fifth clock.*
-   - *Something is watching you. Don't waste time.*
-3. **L'exploration** : la salle contient **12 horloges** qui tournent. Le joueur les examine pour retrouver celle qui cache la clé. Le **clic gauche** récupère une horloge, et la touche **F** arrête leur rotation pour les inspecter plus facilement.
-4. **Le danger** : récupérer la **cinquième horloge** déclenche un **tremblement de terre**.
-5. **La poursuite** : quand le joueur a collecté **les 12 horloges**, un **chien zombie** apparaît et le poursuit à travers la salle. La clé est tombée par terre : le joueur doit la ramasser et rejoindre rapidement la porte de sortie pour s'échapper.
+1. **L'exploration** : la salle contient **12 horloges** qui tournent. Le joueur les examine pour retrouver celle qui cache la clé. Le **clic gauche** récupère une horloge, et la touche **F** arrête leur rotation pour les inspecter plus facilement.
+2. **Le danger** : récupérer la **cinquième horloge** déclenche un **tremblement de terre**.
+3. **La poursuite** : quand le joueur a collecté **les 12 horloges**, un **chien zombie** apparaît et le poursuit à travers la salle. La clé est collecté et le joueur doit rejoindre rapidement la porte de sortie pour s'échapper.
 
 **Objectif :** collecter les horloges, récupérer la clé et atteindre la porte avant que le chien zombie ne l'attrape.
 
 ### ✨ Fonctionnalités
 
-- 🎬 **Écran d'introduction** avec image-titre, bouton START GAME et voix mystérieuse.
 - 🕰️ **Collecte d'horloges** : un raycast depuis la caméra détecte l'horloge visée et le clic gauche la collecte. Un compteur à l'écran indique la progression (**x / 12**).
 - 🗝️ **Horloge spéciale** : l'une des horloges cache la clé.
 - 🌍 **Séisme** : la caméra et la salle se mettent à trembler.
