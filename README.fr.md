@@ -44,7 +44,7 @@
 10. [📁 Structure du projet](#-structure-du-projet)
 11. [🚀 Installation et lancement](#-installation-et-lancement)
 12. [✅ Tests effectués](#-tests-effectués)
-13. [⚠️ Problèmes connus et limitations](#-problèmes-connus-et-limitations)
+13. [⚠️ Problèmes connus et limitations](#️-problèmes-connus-et-limitations)
 14. [🎬 Vidéo de démonstration](#-vidéo-de-démonstration)
 15. [👥 Équipe](#-équipe)
 
