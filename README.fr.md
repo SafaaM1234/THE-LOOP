@@ -419,9 +419,7 @@ Le dossier `Video/` contient trois vidéos présentant le projet :
 - **room1.mp4** : Test du gameplay montrant la séquence Game Over dans la WhiteRoom.
 - **room2.mp4** : Test du gameplay montrant la séquence Game Over dans la salle Shadow.
 
-Pour regarder la démonstration complète du jeu, cliquez sur le lien ci-dessous :
-
-▶️ [**Regarder la démonstration **](https://drive.google.com/file/d/1mYfOu_LliDZY25xCiZdptR68Lt3E_DYM/view?usp=sharing)
+▶️[**Regarder la démonstration**](https://drive.google.com/file/d/1mYfOu_LliDZY25xCiZdptR68Lt3E_DYM/view?usp=sharing)
 
 
 > 📝 *Remarque : de légers décalages sont visibles dans la vidéo. Ils proviennent du lancement simultané du jeu et de l'enregistrement d'écran, qui est lourd pour l'ordinateur utilisé. Ils n'apparaissent pas pendant le jeu normal.*

@@ -420,8 +420,6 @@ The `Video/` folder contains three videos demonstrating the project:
 - **room1.mp4**: Gameplay test showing the Game Over sequence in the WhiteRoom.
 - **room2.mp4**: Gameplay test showing the Game Over sequence in the Shadow room.
 
-To watch the complete gameplay demonstration, click the link below:
-
 ▶️[**Watch the full demo**](https://drive.google.com/file/d/1mYfOu_LliDZY25xCiZdptR68Lt3E_DYM/view?usp=sharing)
 
 
