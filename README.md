@@ -431,7 +431,7 @@ The `Video/` folder contains three videos demonstrating the project:
 This project is developed by:
 
 - 🔷 [**Safaa MOUNKID**](https://github.com/SafaaM1234) 
-- 🔷 [**Imane ZAZA**](https://github.com/zazaimane2005-jpg)
+- 🔷 [**Imane ZAZA**](https://github.com/ZazaImane)
   
 <br>
 
