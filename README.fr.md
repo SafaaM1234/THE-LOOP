@@ -431,7 +431,7 @@ Le dossier `Video/` contient trois vidéos présentant le projet :
 Ce projet a été développé par :
 
 - 🔷 [**Safaa MOUNKID**](https://github.com/SafaaM1234) 
-- 🔷 [**Imane ZAZA**](https://github.com/zazaimane2005-jpg) 
+- 🔷 [**Imane ZAZA**](https://github.com/ZazaImane)
 
 <br>
 
